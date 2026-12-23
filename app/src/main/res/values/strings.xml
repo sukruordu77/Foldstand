@@ -1,0 +1,138 @@
+<resources>
+    <string name="app_name">FoldStand</string>
+    <string name="dream_service_label">FoldStand Başucu Saati</string>
+    <string name="tile_label">Başucu Saati</string>
+    <string name="tile_subtitle_ready">Dokun ve başlat</string>
+    <string name="bedside_activity_label">FoldStand Saat</string>
+    <string name="notification_listener_label">FoldStand AOD Bildirim Simgeleri</string>
+
+    <!-- Navigation -->
+    <string name="nav_clock">Saat</string>
+    <string name="nav_hinge">Menteşe</string>
+    <string name="nav_system">Sistem</string>
+
+    <!-- Top Header & Primary CTA -->
+    <string name="studio_title">FoldStand</string>
+    <string name="studio_subtitle">Galaxy Z Fold Başucu &amp; Çadır Modu</string>
+    <string name="action_launch_bedside">Başucu Modunu Başlat</string>
+    <string name="action_launch_bedside_desc">Şarjda veya şarjsız tam ekran AMOLED saat</string>
+    <string name="action_open_dream_settings">Ekran Koruyucu Ayarlarını Aç</string>
+    <string name="action_open_display_settings">Ekran Ayarlarını Aç</string>
+
+    <!-- Clock Studio -->
+    <string name="section_live_preview">CANLI AMOLED ÖNİZLEME</string>
+    <string name="section_clock_style">Saat Stili</string>
+    <string name="section_clock_color">Saat Rengi</string>
+    <string name="section_display_items">Saatin Altındaki Bilgiler</string>
+
+    <!-- Clock Styles -->
+    <string name="style_one_ui_landscape">One UI Yatay</string>
+    <string name="style_one_ui_landscape_desc">Klasik Samsung AOD estetiği</string>
+    <string name="style_standby_ultra">Gece Çadırı</string>
+    <string name="style_standby_ultra_desc">Uzaktan okunan dev başucu rakamları</string>
+    <string name="style_analog_minimal">Klasik Analog</string>
+    <string name="style_analog_minimal_desc">AMOLED kadran ve ince akrep/yelkovan</string>
+    <string name="style_flex_split">Flex Masaüstü</string>
+    <string name="style_flex_split_desc">Yarı açık ekranda üst saat, alt bilgi</string>
+
+    <!-- Clock Accent Colors -->
+    <string name="color_ice_white">Buz Beyazı</string>
+    <string name="color_one_ui_blue">One UI Mavisi</string>
+    <string name="color_night_red">Gece Kırmızısı</string>
+    <string name="color_warm_amber">Sıcak Kehribar</string>
+    <string name="color_mint_glow">Nane Yeşili</string>
+
+    <!-- Toggles in Clock Studio -->
+    <string name="toggle_24h_title">24 Saat Biçimi</string>
+    <string name="toggle_24h_desc">Saati 00:00 – 23:59 biçiminde göster</string>
+    <string name="toggle_seconds_title">Saniyeyi Göster</string>
+    <string name="toggle_seconds_desc">Canlı saniye göstergesi veya analog saniye kolu</string>
+    <string name="toggle_date_title">Tarih Satırı</string>
+    <string name="toggle_date_desc">Saatin altında gün ve ay bilgisini göster</string>
+    <string name="toggle_notification_icons_title">Bildirim Simgeleri (AOD)</string>
+    <string name="toggle_notification_icons_desc">Bildirimi olan uygulamaların simgelerini saatin altında göster</string>
+    <string name="toggle_status_strip_title">AOD Durum Şeridi</string>
+    <string name="toggle_status_strip_desc">Sonraki alarm, pil, ses modu ve menteşe simgeleri</string>
+
+    <!-- Hinge & Posture Screen -->
+    <string name="hinge_card_title">Canlı Menteşe ve Duruş Algılama</string>
+    <string name="hinge_sensor_available">Donanım menteşe sensörü aktif</string>
+    <string name="hinge_sensor_fallback">Menteşe sensörü yok — Eğim ve yatay algılama aktif</string>
+    <string name="hinge_angle_label">Menteşe Açısı</string>
+    <string name="hinge_angle_unavailable">--°</string>
+    <string name="ambient_light_label">Ortam Işığı</string>
+    <string name="detected_posture_label">Algılanan Duruş</string>
+    <string name="posture_tent">Çadır Modu</string>
+    <string name="posture_tabletop">Yarı Açık (Flex)</string>
+    <string name="posture_landscape">Yatay Masaüstü</string>
+    <string name="posture_portrait">Dikey</string>
+    <string name="posture_flat">Düz Açık</string>
+
+    <string name="section_fold_automation">Katlanma Otomasyonu</string>
+    <string name="toggle_auto_launch_title">Çadır / Yarı Açıkta Otomatik Başlat</string>
+    <string name="toggle_auto_launch_desc">Uygulama açıkken telefonu katladığınızda başucu saatine geç</string>
+    <string name="toggle_force_landscape_title">Çadır Modunda Yatay Kilitle</string>
+    <string name="toggle_force_landscape_desc">Ekranı ters veya düz yatay yöne otomatik çevir</string>
+    <string name="toggle_flex_split_title">Yarı Açık Flex Hizalama</string>
+    <string name="toggle_flex_split_desc">Saati menteşe kat yerinin üst ekranına hizala</string>
+    <string name="hinge_range_title">Tetikleme Menteşe Aralığı</string>
+    <string name="hinge_range_desc">Çadır ve yarı açık mod için algılama açısı: %1$d° – %2$d°</string>
+
+    <string name="section_unplugged_guard">Şarjsız Kullanım Koruması</string>
+    <string name="toggle_unplugged_guard_title">Düşük Pilde Otomatik Kapat</string>
+    <string name="toggle_unplugged_guard_desc">Şarjda değilken pil eşik altına düşerse başucu modunu sonlandır</string>
+    <string name="battery_threshold_label">Pil Koruma Eşiği: %%%1$d</string>
+
+    <!-- System Integration Screen -->
+    <string name="system_hero_title">Sistem Entegrasyonu</string>
+    <string name="system_hero_desc">FoldStand, Android Ekran Koruyucu ve Hızlı Panel ile sisteme doğrudan bağlanır.</string>
+    <string name="system_dream_title">1. Android Ekran Koruyucu (StandBy)</string>
+    <string name="system_dream_desc">Ayarlar › Ekran › Ekran koruyucu bölümünden FoldStand\'i seçin. Şarja taktığınızda otomatik başucu saatine geçer.</string>
+    <string name="system_notif_title">Bildirim Simgeleri Erişimi (One UI AOD)</string>
+    <string name="system_notif_desc">Saatin altında bildirimi olan uygulamaların gerçek simgelerini göstermek için Bildirim Erişimi iznini açın. Yalnızca uygulama simgeleri okunur, mesaj içerikleri kaydedilmez.</string>
+    <string name="system_notif_granted">Bildirim erişimi aktif • Canlı simgeler açık</string>
+    <string name="system_notif_needed">Bildirim erişimi kapalı • Açmak için dokunun</string>
+    <string name="action_open_notif_settings">Bildirim Erişimini Aç</string>
+    <string name="banner_notif_prompt_title">Canlı AOD bildirim simgeleri için izin verin</string>
+    <string name="banner_notif_prompt_desc">Ayarlardan FoldStand bildirim erişimini açtığınızda saatin altında uygulama simgeleri görünür.</string>
+    <string name="system_tile_title">2. Hızlı Panel Kısayolu (Şarjsız Kullanım)</string>
+    <string name="system_tile_desc">Samsung Hızlı Paneli aşağı çekip Düzenle › Başucu Saati kutucuğunu ekleyin. Şarjda olmadan da tek dokunuşla açın.</string>
+    <string name="system_routines_title">3. Samsung Modlar ve Rutinler İpucu</string>
+    <string name="system_routines_desc">Z Fold\'unuzda \"Modlar ve Rutinler\" içinde \"Katlama durumu: Yarı açık + Gece saati → FoldStand aç\" kuralı ekleyerek tamamen otomatikleştirin.</string>
+
+    <string name="section_oled_night">AMOLED ve Gece Koruması</string>
+    <string name="toggle_burn_in_title">OLED Piksel Kaydırma</string>
+    <string name="toggle_burn_in_desc">Samsung AOD gibi her dakika saati hafifçe kaydırarak ekran yanığını önler</string>
+    <string name="toggle_auto_dim_title">Işık Sensörlü Otomatik Karartma</string>
+    <string name="toggle_auto_dim_desc">Oda karardığında ekran parlaklığını otomatik düşürür</string>
+    <string name="toggle_night_red_title">Karanlıkta Gece Kırmızısı</string>
+    <string name="toggle_night_red_desc">Ortam 10 lux altına düştüğünde göz yormayan kırmızı tona geçer</string>
+    <string name="brightness_slider_label">Manuel Gece Parlaklığı: %%%1$d</string>
+
+    <string name="system_aod_note_title">One UI AOD ve Sistem Entegrasyonu Hakkında</string>
+    <string name="system_aod_note_desc">Samsung\'un yerleşik AOD servisi üretici imzasıyla korunduğundan üçüncü parti uygulamalar doğrudan sistem AOD\'unu değiştiremez. FoldStand; Android Ekran Koruyucu (DreamService), Hızlı Panel kutucuğu, canlı Bildirim Erişimi simgeleri ve gerçek menteşe sensörleriyle sisteme en yakın deneyimi sunar.</string>
+    <string name="cd_notification_app_icon">Uygulama bildirim simgesi</string>
+
+    <!-- Bedside Mode Controls & Status -->
+    <string name="bedside_hint_tap">Kontroller için dokunun • Çıkmak için yukarı kaydırın</string>
+    <string name="bedside_exit">Kapat</string>
+    <string name="bedside_brightness">Parlaklık</string>
+    <string name="bedside_style">Stil</string>
+    <string name="bedside_night_red_short">Gece Kırmızısı</string>
+    <string name="bedside_charging">Şarj oluyor</string>
+    <string name="bedside_no_alarm">Alarm yok</string>
+    <string name="bedside_ringer_silent">Sessiz</string>
+    <string name="bedside_ringer_vibrate">Titreşim</string>
+    <string name="bedside_ringer_normal">Sesli</string>
+    <string name="bedside_battery_paused">Pil koruma eşiğine ulaşıldı</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_nightstand_banner">Çadır modunda başucu saati gösteren katlanabilir telefon</string>
+    <string name="cd_close_bedside">Başucu modunu kapat</string>
+    <string name="cd_next_style">Sonraki saat stili</string>
+    <string name="cd_toggle_night_red">Gece kırmızısı filtresini aç veya kapat</string>
+    <string name="cd_alarm_status">Sonraki alarm durumu</string>
+    <string name="cd_battery_status">Pil durumu</string>
+    <string name="cd_ringer_status">Ses modu durumu</string>
+    <string name="cd_posture_status">Menteşe duruş durumu</string>
+</resources>
