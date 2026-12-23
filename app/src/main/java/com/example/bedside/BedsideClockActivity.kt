@@ -59,6 +59,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.window.layout.FoldingFeature
 import androidx.window.layout.WindowInfoTracker
 import com.example.R
+import com.example.data.ClockAccent
 import com.example.data.ClockPreferencesRepository
 import com.example.data.FoldStandSettings
 import com.example.sensors.DevicePosture
@@ -342,17 +343,20 @@ private fun BedsideClockScreen(
                             )
                         }
 
+                        val isNightRedActive = manualNightRed ?: (
+                            settings.clockAccent == ClockAccent.NIGHT_RED ||
+                                (settings.darkRoomRedMode && sensorState.isDarkRoom)
+                            )
                         IconButton(
                             onClick = {
-                                val next = !(manualNightRed ?: false)
-                                manualNightRed = next
+                                manualNightRed = !isNightRedActive
                             },
                             modifier = Modifier.testTag("bedside_night_red_button")
                         ) {
                             Icon(
                                 imageVector = Icons.Rounded.Nightlight,
                                 contentDescription = stringResource(R.string.cd_toggle_night_red),
-                                tint = if (manualNightRed == true) NightVisionRed else MaterialTheme.colorScheme.onSurfaceVariant,
+                                tint = if (isNightRedActive) NightVisionRed else MaterialTheme.colorScheme.onSurfaceVariant,
                                 modifier = Modifier.size(22.dp)
                             )
                         }

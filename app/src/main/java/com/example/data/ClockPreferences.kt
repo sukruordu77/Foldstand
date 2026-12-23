@@ -47,7 +47,7 @@ data class FoldStandSettings(
     val showStatusStrip: Boolean = true,
     val burnInProtection: Boolean = true,
     val autoDimWithLightSensor: Boolean = true,
-    val darkRoomRedMode: Boolean = true,
+    val darkRoomRedMode: Boolean = false,
     val manualBrightness: Float = 0.28f,
     val autoLaunchOnFoldPosture: Boolean = true,
     val forceLandscapeInTentMode: Boolean = true,
@@ -96,7 +96,7 @@ class ClockPreferencesRepository(private val context: Context) {
             showStatusStrip = prefs[Keys.SHOW_STATUS_STRIP] ?: true,
             burnInProtection = prefs[Keys.BURN_IN_PROTECTION] ?: true,
             autoDimWithLightSensor = prefs[Keys.AUTO_DIM] ?: true,
-            darkRoomRedMode = prefs[Keys.DARK_ROOM_RED] ?: true,
+            darkRoomRedMode = prefs[Keys.DARK_ROOM_RED] ?: false,
             manualBrightness = (prefs[Keys.MANUAL_BRIGHTNESS] ?: 0.28f).coerceIn(0.05f, 1.0f),
             autoLaunchOnFoldPosture = prefs[Keys.AUTO_LAUNCH_FOLD] ?: true,
             forceLandscapeInTentMode = prefs[Keys.FORCE_LANDSCAPE_TENT] ?: true,
@@ -122,7 +122,12 @@ class ClockPreferencesRepository(private val context: Context) {
     }
 
     suspend fun setClockAccent(accent: ClockAccent) {
-        context.foldStandDataStore.edit { it[Keys.CLOCK_ACCENT] = accent.name }
+        context.foldStandDataStore.edit { prefs ->
+            prefs[Keys.CLOCK_ACCENT] = accent.name
+            if (accent != ClockAccent.NIGHT_RED) {
+                prefs[Keys.DARK_ROOM_RED] = false
+            }
+        }
     }
 
     suspend fun setUse24HourFormat(enabled: Boolean) {
