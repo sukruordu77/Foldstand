@@ -2,7 +2,12 @@ name: Build FoldStand APK
 
 on:
   push:
+    tags-ignore:
+      - '*'
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build-apk:
@@ -50,9 +55,22 @@ jobs:
       - name: Build Debug APK
         run: gradle :app:assembleDebug --no-daemon
 
-      - name: Upload FoldStand APK
+      - name: Upload FoldStand APK Artifact
         uses: actions/upload-artifact@v4
         with:
           name: FoldStand-APK
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+
+      - name: Publish direct APK to Releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk FoldStand.apk
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest FoldStand.apk --clobber
+          else
+            gh release create latest FoldStand.apk \
+              --title "FoldStand APK (En Son Sürüm)" \
+              --notes "Doğrudan telefonunuza indirip kurabileceğiniz FoldStand.apk dosyası."
+          fi
